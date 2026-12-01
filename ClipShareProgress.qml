@@ -4,6 +4,7 @@ import Quickshell.Wayland
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PanelWindow {
     id: root
@@ -59,7 +60,7 @@ PanelWindow {
                 width: parent.width
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: root.daemon && root.daemon.operationState === "error" ? "error"
                         : root.daemon && root.daemon.operationState === "success" ? "check_circle"
                         : root.daemon && root.daemon.operationKind === "sharing" ? "cloud_upload" : "compress"
