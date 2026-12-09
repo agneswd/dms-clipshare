@@ -20,7 +20,7 @@ ClipShare is a Dank Material Shell plugin for recording a screen region and deci
 
 ## Requirements
 
-- Dank Material Shell 1.5.2 or newer
+- Dank Material Shell 2.0.0 or newer
 - Niri, Hyprland, or MangoWC
 - `gpu-screen-recorder`
 - `ffmpeg` and `ffprobe`
